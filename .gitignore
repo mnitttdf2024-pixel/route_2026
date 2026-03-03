@@ -1,0 +1,86 @@
+# ----------------------------
+# OS / Editor
+# ----------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# ----------------------------
+# Python bytecode / caches
+# ----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ----------------------------
+# Virtual envs (you have ./venv)
+# ----------------------------
+/venv/
+/.venv/
+env/
+ENV/
+.conda/
+
+# ----------------------------
+# Env / secrets
+# ----------------------------
+.env
+.env.*
+*.key
+*.pem
+
+# ----------------------------
+# Python tooling
+# ----------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# ----------------------------
+# Jupyter
+# ----------------------------
+.ipynb_checkpoints/
+
+# ----------------------------
+# Project data + outputs (repo root)
+# ----------------------------
+/data/
+/results/
+
+# If you want to keep a placeholder or description file:
+!data/.gitkeep
+!data/README.md
+!results/.gitkeep
+!results/README.md
+
+# ----------------------------
+# Common large artifacts (anywhere)
+# ----------------------------
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.pkl
+*.npz
+*.npy
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.csv
+*.parquet
+*.feather
+
+# Logs
+*.log
+/logs/
